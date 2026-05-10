@@ -1,12 +1,22 @@
-// Autores: [COLOQUE O NOME DOS PARTICIPANTES AQUI]
+// Autores: Hibrael Andre Cidade Xavier, Enzo Rosa, Álvaro Feltrin
 
 namespace RevendaAutomotiva
 {
+    // PILAR: HERANÇA
+    // Cada classe concreta herda da sua categoria intermediária.
+
+    // PILAR: POLIMORFISMO
+    // Cada classe implementa ExibirDados() de forma própria,
+    // cumprindo o contrato da interface IExibivel definido em Veiculo.
+    // Ao chamar ExibirDados() via referência Veiculo, o C# executa
+    // o método correto de cada tipo concreto — isso é polimorfismo.
+
     // ── DePassageiros ──────────────────────────────────────────
 
     public class Bicicleta : DePassageiros
     {
-        public string Tipo { get; set; }   // Urbana, Mountain, Speed
+        // PILAR: ENCAPSULAMENTO
+        public string Tipo { get; set; }
         public int QtdMarchas { get; set; }
 
         public Bicicleta(string marca, string modelo, int ano, string cor, double preco, string placa,
@@ -17,10 +27,11 @@ namespace RevendaAutomotiva
             QtdMarchas = qtdMarchas;
         }
 
+        // PILAR: POLIMORFISMO — implementação obrigatória do contrato IExibivel
         public override void ExibirDados()
         {
             Console.WriteLine("  [BICICLETA]");
-            base.ExibirDados();
+            ExibirDadosCategoria();
             Console.WriteLine($"  Tipo    : {Tipo}");
             Console.WriteLine($"  Marchas : {QtdMarchas}");
         }
@@ -28,6 +39,7 @@ namespace RevendaAutomotiva
 
     public class Automovel : DePassageiros
     {
+        // PILAR: ENCAPSULAMENTO
         public int NumPortas { get; set; }
         public string Combustivel { get; set; }
 
@@ -39,10 +51,11 @@ namespace RevendaAutomotiva
             Combustivel = combustivel;
         }
 
+        // PILAR: POLIMORFISMO — implementação obrigatória do contrato IExibivel
         public override void ExibirDados()
         {
             Console.WriteLine("  [AUTOMÓVEL]");
-            base.ExibirDados();
+            ExibirDadosCategoria();
             Console.WriteLine($"  Portas      : {NumPortas}");
             Console.WriteLine($"  Combustível : {Combustivel}");
         }
@@ -50,6 +63,7 @@ namespace RevendaAutomotiva
 
     public class Motocicleta : DePassageiros
     {
+        // PILAR: ENCAPSULAMENTO
         public int Cilindradas { get; set; }
 
         public Motocicleta(string marca, string modelo, int ano, string cor, double preco, string placa,
@@ -59,10 +73,11 @@ namespace RevendaAutomotiva
             Cilindradas = cilindradas;
         }
 
+        // PILAR: POLIMORFISMO — implementação obrigatória do contrato IExibivel
         public override void ExibirDados()
         {
             Console.WriteLine("  [MOTOCICLETA]");
-            base.ExibirDados();
+            ExibirDadosCategoria();
             Console.WriteLine($"  Cilindradas : {Cilindradas} cc");
         }
     }
@@ -71,6 +86,7 @@ namespace RevendaAutomotiva
 
     public class Caminhonete : DeCarga
     {
+        // PILAR: ENCAPSULAMENTO
         public string TipoCacamba { get; set; }
 
         public Caminhonete(string marca, string modelo, int ano, string cor, double preco, string placa,
@@ -80,16 +96,18 @@ namespace RevendaAutomotiva
             TipoCacamba = tipoCacamba;
         }
 
+        // PILAR: POLIMORFISMO — implementação obrigatória do contrato IExibivel
         public override void ExibirDados()
         {
             Console.WriteLine("  [CAMINHONETE]");
-            base.ExibirDados();
+            ExibirDadosCategoria();
             Console.WriteLine($"  Tipo de Caçamba : {TipoCacamba}");
         }
     }
 
     public class Caminhao : DeCarga
     {
+        // PILAR: ENCAPSULAMENTO
         public int QtdEixos { get; set; }
         public string TipoCarroceria { get; set; }
 
@@ -101,10 +119,11 @@ namespace RevendaAutomotiva
             TipoCarroceria = tipoCarroceria;
         }
 
+        // PILAR: POLIMORFISMO — implementação obrigatória do contrato IExibivel
         public override void ExibirDados()
         {
             Console.WriteLine("  [CAMINHÃO]");
-            base.ExibirDados();
+            ExibirDadosCategoria();
             Console.WriteLine($"  Eixos       : {QtdEixos}");
             Console.WriteLine($"  Carroceria  : {TipoCarroceria}");
         }
@@ -114,6 +133,7 @@ namespace RevendaAutomotiva
 
     public class Utilitario : DeMisto
     {
+        // PILAR: ENCAPSULAMENTO
         public int NumPortas { get; set; }
         public string Combustivel { get; set; }
 
@@ -125,10 +145,11 @@ namespace RevendaAutomotiva
             Combustivel = combustivel;
         }
 
+        // PILAR: POLIMORFISMO — implementação obrigatória do contrato IExibivel
         public override void ExibirDados()
         {
             Console.WriteLine("  [UTILITÁRIO]");
-            base.ExibirDados();
+            ExibirDadosCategoria();
             Console.WriteLine($"  Portas      : {NumPortas}");
             Console.WriteLine($"  Combustível : {Combustivel}");
         }

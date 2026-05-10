@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RevendaAutomotiva")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdecc94b485547a6fdde43339581e5879e998e83")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2ec4b02a4a1df1b2db55dab5190b612fd834352b")]
 [assembly: System.Reflection.AssemblyProductAttribute("RevendaAutomotiva")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RevendaAutomotiva")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

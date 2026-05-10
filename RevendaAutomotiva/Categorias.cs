@@ -1,9 +1,15 @@
-// Autores: [COLOQUE O NOME DOS PARTICIPANTES AQUI]
+// Autores: Hibrael Andre Cidade Xavier, Enzo Rosa, Álvaro Feltrin
 
 namespace RevendaAutomotiva
 {
+    // PILAR: HERANÇA
+    // Classes intermediárias também são abstratas — herdam de Veiculo
+    // e adicionam atributos da categoria, mas ainda não implementam ExibirDados().
+    // A implementação fica obrigatoriamente nas subclasses concretas.
+
     public abstract class DePassageiros : Veiculo
     {
+        // PILAR: ENCAPSULAMENTO
         public int CapacidadePassageiros { get; set; }
 
         public DePassageiros(string marca, string modelo, int ano, string cor, double preco, string placa, int capacidadePassageiros)
@@ -12,15 +18,18 @@ namespace RevendaAutomotiva
             CapacidadePassageiros = capacidadePassageiros;
         }
 
-        public override void ExibirDados()
+        // Método auxiliar protegido para exibir dados da categoria.
+        // PILAR: ENCAPSULAMENTO — acessível apenas pelas subclasses.
+        protected void ExibirDadosCategoria()
         {
-            base.ExibirDados();
+            ExibirDadosBase();
             Console.WriteLine($"  Capacidade de Passageiros: {CapacidadePassageiros}");
         }
     }
 
     public abstract class DeCarga : Veiculo
     {
+        // PILAR: ENCAPSULAMENTO
         public double CapacidadeCargaKg { get; set; }
 
         public DeCarga(string marca, string modelo, int ano, string cor, double preco, string placa, double capacidadeCargaKg)
@@ -29,15 +38,16 @@ namespace RevendaAutomotiva
             CapacidadeCargaKg = capacidadeCargaKg;
         }
 
-        public override void ExibirDados()
+        protected void ExibirDadosCategoria()
         {
-            base.ExibirDados();
+            ExibirDadosBase();
             Console.WriteLine($"  Capacidade de Carga: {CapacidadeCargaKg} kg");
         }
     }
 
     public abstract class DeMisto : Veiculo
     {
+        // PILAR: ENCAPSULAMENTO
         public int CapacidadePassageiros { get; set; }
         public double CapacidadeCargaKg { get; set; }
 
@@ -48,9 +58,9 @@ namespace RevendaAutomotiva
             CapacidadeCargaKg = capacidadeCargaKg;
         }
 
-        public override void ExibirDados()
+        protected void ExibirDadosCategoria()
         {
-            base.ExibirDados();
+            ExibirDadosBase();
             Console.WriteLine($"  Capacidade de Passageiros: {CapacidadePassageiros}");
             Console.WriteLine($"  Capacidade de Carga: {CapacidadeCargaKg} kg");
         }

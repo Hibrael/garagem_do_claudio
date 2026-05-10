@@ -1,4 +1,4 @@
-// Autores: [COLOQUE O NOME DOS PARTICIPANTES AQUI]
+// Autores: Hibrael Andre Cidade Xavier, Enzo Rosa, Álvaro Feltrin
 
 using RevendaAutomotiva;
 
@@ -21,6 +21,9 @@ string endereco = Console.ReadLine()!;
 Console.Write("Telefone         : ");
 string telefone = Console.ReadLine()!;
 
+// PILAR: ABSTRAÇÃO
+// Criamos um objeto Revenda passando apenas os dados necessários.
+// Os detalhes internos de como a Revenda armazena veículos ficam escondidos.
 Revenda revenda = new Revenda(nomeRevenda, cnpj, endereco, telefone);
 Console.WriteLine("\n✔ Revenda cadastrada com sucesso!");
 
@@ -33,8 +36,9 @@ while (executando)
     Console.WriteLine("║              MENU PRINCIPAL          ║");
     Console.WriteLine("╠══════════════════════════════════════╣");
     Console.WriteLine("║  1 - Cadastrar Veículo               ║");
-    Console.WriteLine("║  2 - Listar Veículos do Pátio        ║");
-    Console.WriteLine("║  3 - Exibir Dados da Revenda         ║");
+    Console.WriteLine("║  2 - Listar Todos os Veículos        ║");
+    Console.WriteLine("║  3 - Listar por Tipo de Veículo      ║");
+    Console.WriteLine("║  4 - Exibir Dados da Revenda         ║");
     Console.WriteLine("║  0 - Sair                            ║");
     Console.WriteLine("╚══════════════════════════════════════╝");
     Console.Write("\nOpção: ");
@@ -50,6 +54,9 @@ while (executando)
             revenda.ListarVeiculos();
             break;
         case "3":
+            MenuFiltro(revenda);
+            break;
+        case "4":
             revenda.ExibirDados();
             break;
         case "0":
@@ -62,8 +69,36 @@ while (executando)
     }
 }
 
-// ── Funções de Cadastro ────────────────────────────────────────
+// ── Menu de Filtro por Tipo ────────────────────────────────────
+static void MenuFiltro(Revenda revenda)
+{
+    Console.WriteLine("\n── Filtrar por Tipo ──");
+    Console.WriteLine("  1 - Bicicleta");
+    Console.WriteLine("  2 - Automóvel");
+    Console.WriteLine("  3 - Motocicleta");
+    Console.WriteLine("  4 - Caminhonete");
+    Console.WriteLine("  5 - Caminhão");
+    Console.WriteLine("  6 - Utilitário");
+    Console.Write("\nEscolha o tipo: ");
 
+    string tipo = Console.ReadLine()!;
+
+    // PILAR: POLIMORFISMO
+    // O método genérico ListarPorTipo<T> recebe o tipo concreto como parâmetro
+    // e filtra a lista usando polimorfismo — sem precisar de um switch gigante na Revenda.
+    switch (tipo)
+    {
+        case "1": revenda.ListarPorTipo<Bicicleta>(); break;
+        case "2": revenda.ListarPorTipo<Automovel>(); break;
+        case "3": revenda.ListarPorTipo<Motocicleta>(); break;
+        case "4": revenda.ListarPorTipo<Caminhonete>(); break;
+        case "5": revenda.ListarPorTipo<Caminhao>(); break;
+        case "6": revenda.ListarPorTipo<Utilitario>(); break;
+        default: Console.WriteLine("\n⚠ Tipo inválido."); break;
+    }
+}
+
+// ── Cadastro de Veículo ────────────────────────────────────────
 static void CadastrarVeiculo(Revenda revenda)
 {
     Console.WriteLine("\n── Tipo de Veículo ──");
@@ -77,7 +112,7 @@ static void CadastrarVeiculo(Revenda revenda)
 
     string tipo = Console.ReadLine()!;
 
-    // Dados comuns a todos os veículos
+    // Dados comuns a todos os veículos (herdados de Veiculo)
     Console.WriteLine("\n── Dados Gerais ──");
     Console.Write("Marca  : "); string marca = Console.ReadLine()!;
     Console.Write("Modelo : "); string modelo = Console.ReadLine()!;
@@ -86,13 +121,16 @@ static void CadastrarVeiculo(Revenda revenda)
     Console.Write("Preço  : "); double preco = double.Parse(Console.ReadLine()!);
     Console.Write("Placa  : "); string placa = Console.ReadLine()!;
 
+    // PILAR: HERANÇA + ABSTRAÇÃO
+    // Cada objeto criado é de um tipo concreto específico, mas é armazenado
+    // como Veiculo na lista — a herança permite esse tratamento unificado.
     switch (tipo)
     {
         case "1":
             Console.WriteLine("\n── Dados da Bicicleta ──");
-            Console.Write("Capacidade de Passageiros : "); int capPassBike = int.Parse(Console.ReadLine()!);
+            Console.Write("Capacidade de Passageiros  : "); int capPassBike = int.Parse(Console.ReadLine()!);
             Console.Write("Tipo (Urbana/Mountain/Speed): "); string tipoBike = Console.ReadLine()!;
-            Console.Write("Quantidade de Marchas      : "); int marchas = int.Parse(Console.ReadLine()!);
+            Console.Write("Quantidade de Marchas       : "); int marchas = int.Parse(Console.ReadLine()!);
             revenda.AdicionarVeiculo(new Bicicleta(marca, modelo, ano, cor, preco, placa, capPassBike, tipoBike, marchas));
             break;
 
