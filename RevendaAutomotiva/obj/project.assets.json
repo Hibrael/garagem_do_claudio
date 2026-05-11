@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\hibra\\.nuget\\packages\\": {}
+    "C:\\Users\\hiiro\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\projetos\\garagem_do_claudio\\RevendaAutomotiva\\RevendaAutomotiva.csproj",
+      "projectUniqueName": "D:\\Tiu LU\\garagem_do_claudio-main\\RevendaAutomotiva\\RevendaAutomotiva.csproj",
       "projectName": "RevendaAutomotiva",
-      "projectPath": "C:\\projetos\\garagem_do_claudio\\RevendaAutomotiva\\RevendaAutomotiva.csproj",
-      "packagesPath": "C:\\Users\\hibra\\.nuget\\packages\\",
-      "outputPath": "C:\\projetos\\garagem_do_claudio\\RevendaAutomotiva\\obj\\",
+      "projectPath": "D:\\Tiu LU\\garagem_do_claudio-main\\RevendaAutomotiva\\RevendaAutomotiva.csproj",
+      "packagesPath": "C:\\Users\\hiiro\\.nuget\\packages\\",
+      "outputPath": "D:\\Tiu LU\\garagem_do_claudio-main\\RevendaAutomotiva\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\hibra\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\hiiro\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
