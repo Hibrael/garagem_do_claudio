@@ -13,3 +13,17 @@ C:\projetos\garagem_do_claudio\RevendaAutomotiva\obj\Debug\net10.0\refint\Revend
 C:\projetos\garagem_do_claudio\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.pdb
 C:\projetos\garagem_do_claudio\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.genruntimeconfig.cache
 C:\projetos\garagem_do_claudio\RevendaAutomotiva\obj\Debug\net10.0\ref\RevendaAutomotiva.dll
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\bin\Debug\net10.0\RevendaAutomotiva.exe
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\bin\Debug\net10.0\RevendaAutomotiva.deps.json
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\bin\Debug\net10.0\RevendaAutomotiva.runtimeconfig.json
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\bin\Debug\net10.0\RevendaAutomotiva.dll
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\bin\Debug\net10.0\RevendaAutomotiva.pdb
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.AssemblyInfoInputs.cache
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.AssemblyInfo.cs
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.csproj.CoreCompileInputs.cache
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.dll
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\refint\RevendaAutomotiva.dll
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.pdb
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\RevendaAutomotiva.genruntimeconfig.cache
+D:\Tiu LU\garagem_do_claudio-main\RevendaAutomotiva\obj\Debug\net10.0\ref\RevendaAutomotiva.dll
